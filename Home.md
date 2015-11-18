@@ -6,8 +6,8 @@ Welcome to the iLib wiki!
 * [iLib API Reference latest development release](http://www.jedlsoft.com/jedlsoft/ilib/jsdoc/)
 
 ## Knowledge Base
-* [CLDR data](https://github.com/iLib-js/iLib/wiki/CLDR)
-* [UCD data](https://github.com/iLib-js/iLib/wiki/UCD)
+* [CLDR](https://github.com/iLib-js/iLib/wiki/CLDR)
+* [UCD](https://github.com/iLib-js/iLib/wiki/UCD)
 * [Calendar](https://github.com/iLib-js/iLib/wiki/UCD)
 * [PhoneNumber Formatting Information](https://github.com/iLib-js/iLib/wiki/UCD)
 * [Character Normalization](https://github.com/iLib-js/iLib/wiki/UCD)
