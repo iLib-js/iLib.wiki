@@ -8,9 +8,9 @@ Welcome to the iLib wiki!
 ## Knowledge Base
 * [CLDR](https://github.com/iLib-js/iLib/wiki/CLDR)
 * [UCD](https://github.com/iLib-js/iLib/wiki/UCD)
-* [Calendar](https://github.com/iLib-js/iLib/wiki/UCD)
-* [PhoneNumber Formatting Information](https://github.com/iLib-js/iLib/wiki/UCD)
-* [Character Normalization](https://github.com/iLib-js/iLib/wiki/UCD)
-* [Collation](https://github.com/iLib-js/iLib/wiki/UCD)
+* [Calendar](https://github.com/iLib-js/iLib/wiki/Calendar)
+* [PhoneNumber Formatting Information](https://github.com/iLib-js/iLib/wiki/PhoneNumber)
+* [Character Normalization](https://github.com/iLib-js/iLib/wiki/Normalization)
+* [Collation](https://github.com/iLib-js/iLib/wiki/Collation)
 
 ## Reference Sites
