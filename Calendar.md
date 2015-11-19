@@ -1,4 +1,5 @@
 # General
+* [Calendar.sk](http://calendar.zoznam.sk/)
 * http://www.timeanddate.com/calendar/
 
 
