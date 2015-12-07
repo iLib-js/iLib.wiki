@@ -1,4 +1,4 @@
-## How to Implementation
+## About PhoneNumber Formatting
  1. 전화번호 포맷팅은 General 한 Standard Rule 이 존재 하지 않는다.
  2. Wikipedia, [ITU](http://www.itu.int/en/Pages/default.aspx), [E.164](https://en.wikipedia.org/wiki/E.164), [Numbering Plan](https://www.numberingplans.com/)
  3. 위의 싸이트들을 참고하여 각국의 Numbering Plan 을 확인하고, 해당 나라의 대표 WebSite등도 참고하여 자료를 수집한다. 실제 해당 나라 출신 동료가 있으면 물어보고 확인을 받는다. 
