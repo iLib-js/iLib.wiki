@@ -15,3 +15,4 @@ Welcome to the iLib wiki!
 * [About Javascript](https://github.com/iLib-js/iLib/wiki/JavaScript)
 
 ## Reference Sites
+* [BCP-47 Validator](http://schneegans.de/lv/)
