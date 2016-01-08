@@ -16,3 +16,5 @@ Welcome to the iLib wiki!
 
 ## Reference Sites
 * [BCP-47 Validator](http://schneegans.de/lv/)
+* [w3 International](http://www.w3.org/International/)
+* [Unicod Table](http://unicode-table.com/en/blocks/)
