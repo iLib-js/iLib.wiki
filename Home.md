@@ -7,7 +7,7 @@ Welcome to the iLib wiki!
 
 ## Knowledge Base
 * [CLDR](https://github.com/iLib-js/iLib/wiki/CLDR) : Common Data Locale Repository
-* [UCD](https://github.com/iLib-js/iLib/wiki/UCD)
+* [UCD](https://github.com/iLib-js/iLib/wiki/UCD): Unicode Character Database
 * [Calendar](https://github.com/iLib-js/iLib/wiki/Calendar)
 * [PhoneNumber Formatting Information](https://github.com/iLib-js/iLib/wiki/PhoneNumber)
 * [Character Normalization](https://github.com/iLib-js/iLib/wiki/Normalization)
