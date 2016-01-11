@@ -4,6 +4,7 @@ Welcome to the iLib wiki!
 * [iLib sourceforge wiki](https://sourceforge.net/p/i18nlib/wiki/iLib%20-%20an%20internationalization%20library%20written%20in%20Javascript/)
 * [iLib API Reference latest stable](http://www.jedlsoft.com/jedlsoft/ilib/11.0/jsdoc/)
 * [iLib API Reference latest development release](http://www.jedlsoft.com/jedlsoft/ilib/jsdoc/)
+* [Related Private Repository](https://github.com/enyojs/iLib)
 
 ## Knowledge Base
 * [CLDR](https://github.com/iLib-js/iLib/wiki/CLDR) : Common Data Locale Repository
