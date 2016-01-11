@@ -1,10 +1,31 @@
 ### [CLDR](http://cldr.unicode.org/)
 * iLib 은 현재 CLDR 26.0.1 버전으로 Sync Up 하는 작업을 하고 있는 중.
-
 * svn checkout http://www.unicode.org/repos/cldr-aux/json/
 * https://github.com/unicode-cldr/cldr-json
-
 * [CLDR Version 26 Summary](http://www.unicode.org/cldr/charts/26/summary/root.html)
 * [Date Field Symbole Table](http://unicode.org/reports/tr35/tr35-dates.html#Date_Field_Symbol_Table)
 * [Date Field Symbole Table](http://unicode.org/reports/tr35/tr35-dates.html#Date_Field_Symbol_Table)
 * [Plural Data](http://unicode.org/reports/tr35/tr35-numbers.html#Language_Plural_Rules)
+
+* CLDR to iLib LocaleData
+ * 12/24 시간의 정보 : locale/ca-gregorian.json 의 timeFormats 에서 시간을 표시해주는 H 값을 통해 확인.  
+H : 24 시간 / h : 12 시간
+
+ * firstDay/weekendStart/weekendEnd : supplemental/weekData.json  
+ {"sun":0, "mon":1, "tue":2, "wed":3, "thu":4, "fri":5, "sat":6}
+
+ * DateFmt 에서 Length에 따른 Month 표시  : locale/ca-gregorian.json  
+M:	1,2,3…..12  
+MM:	01,02,03….12  
+MMM:	months->format->abbreviated  
+MMMM:	months->format->wide  
+N	:months->format->abbreviated 에서 앞에서 두글자만 추출  
+N	:months->format->narrow  
+
+ * percent: locale/numbers.json  
+percentFormats-numberSystem 에서의 %의 위치
+
+ * Decimal Seperator, Number Grouping : locale/numbers.json  
+defaultNumberingSystem": 의 값을 먼저 확인한 후에 "latn”
+symbols-numberSystem-""   에서의 decimal, group symbol 확인한다.  
+예를 들어, fa-IR 의 경우, "defaultNumberingSystem": "arabext" 이면, "symbols-numberSystem-latn" 이 아니라, "symbols-numberSystem-arabext" 의 decimal, group symbol  을 확인해야한다. 
