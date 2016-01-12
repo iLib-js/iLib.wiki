@@ -14,6 +14,10 @@ H : 24 시간 / h : 12 시간
  * firstDay/weekendStart/weekendEnd : supplemental/weekData.json  
  {"sun":0, "mon":1, "tue":2, "wed":3, "thu":4, "fri":5, "sat":6}
 
+ * AM/PM translated string  
+calendar-> dayPeriods -> format -> wide
+
+
  * DateFmt 에서 Length에 따른 Month 표시  : locale/ca-gregorian.json  
 M:	1,2,3…..12  
 MM:	01,02,03….12  
