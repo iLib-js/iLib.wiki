@@ -26,6 +26,10 @@ MMMM:	months->format->wide
 N	:months->format->abbreviated 에서 앞에서 두글자만 추출  
 N	:months->format->narrow  
 
+ * timeFormat  
+timeFormats->long
+
+
  * percent: locale/numbers.json  
 percentFormats-numberSystem 에서의 %의 위치
 
