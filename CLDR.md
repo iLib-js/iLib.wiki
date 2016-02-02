@@ -27,10 +27,10 @@ N	:months->format->abbreviated 에서 앞에서 두글자만 추출
 N	:months->format->narrow  
 
  * DateFmt 에서 Length에 따른 요일 표시  : locale/ca-gregorian.json  
-EEEE:	days->format->wide  
-EEE:	days->format->abbreviated  
-EE:	days->format->short  
-E:	days->format->narrow  
+EEEE(full):	days->format->wide  
+EEE(long):	days->format->abbreviated  
+EE(medium):	days->format->short  
+E(short):	days->format->narrow  
 
 
  * timeFormat  
