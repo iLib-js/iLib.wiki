@@ -37,6 +37,10 @@ E(short):	days->format->narrow
 timeFormats->long
 
 
+ * date-time order  
+{time} : 0, {date} : 1
+
+
  * percent: locale/numbers.json  
 percentFormats-numberSystem 에서의 %의 위치
 
