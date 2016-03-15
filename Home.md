@@ -13,7 +13,6 @@ Welcome to the iLib wiki!
 * [PhoneNumber Formatting Information](https://github.com/iLib-js/iLib/wiki/PhoneNumber)
 * [Character Normalization](https://github.com/iLib-js/iLib/wiki/Normalization)
 * [Collation](https://github.com/iLib-js/iLib/wiki/Collation)
-* [About Javascript](https://github.com/iLib-js/iLib/wiki/JavaScript)
 
 ## Reference Sites
 * [BCP-47 Validator](http://schneegans.de/lv/)
