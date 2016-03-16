@@ -29,7 +29,8 @@ calendar.month.format.wide와 calendar.months["stand-alone"].wide의 값이 다�
 LLLL:	Calendar.months["stand-alone"].wide   
 LLL:	Calendar.months["stand-alone"].abbreviated   
 LL:	Calendar.months["stand-alone"].abbreviated 에서 앞의 두 글자 추출.   
-L:	Calendar.months["stand-alone"].narrow
+L:	Calendar.months["stand-alone"].narrow   
+asianLangs(ko, zh, ja) 의 d, m, y standAlone 표기는, calendar.dateTimeFormats.availableFormats의  d, m, y 포맷 템플릿을 따른다. 
 
  * DateFmt 에서 Length에 따른 요일 표시  : locale/ca-gregorian.json  
 EEEE(full):	days->format->wide  
