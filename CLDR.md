@@ -23,14 +23,24 @@ M:	1,2,3…..12
 MM:	01,02,03….12  
 MMM:	months->format->abbreviated  
 MMMM:	months->format->wide  
-N	:months->format->abbreviated 에서 앞에서 두글자만 추출  
+NN	:months->format->abbreviated 에서 앞에서 두글자만 추출  
 N	:months->format->narrow  
+calendar.month.format.wide와 calendar.months["stand-alone"].wide의 값이 다르지 다르면 "standAlone" 포맷생성.   
+LLLL:	Calendar.months["stand-alone"].wide   
+LLL:	Calendar.months["stand-alone"].abbreviated   
+LL:	Calendar.months["stand-alone"].abbreviated 에서 앞의 두 글자 추출.   
+L:	Calendar.months["stand-alone"].narrow
 
  * DateFmt 에서 Length에 따른 요일 표시  : locale/ca-gregorian.json  
 EEEE(full):	days->format->wide  
 EEE(long):	days->format->abbreviated  
 EE(medium):	days->format->short  
 E(short):	days->format->narrow  
+calendar.month.format.wide와 calendar.months["stand-alone"].wide의 값이 다르지 다르면 "standAlone" 포맷생성.      
+cccc:	Calendar.days["stand-alone"].wide   
+ccc:	Calendar.days["stand-alone"].abbreviated   
+cc:	Calendar.days["stand-alone"].short   
+c:	Calendar.days["stand-alone"].narrow
 
 
  * timeFormat  
@@ -41,8 +51,14 @@ timeFormats->long
 {time} : 0, {date} : 1
 
 
+ * duration  
+{time} : 0, {date} : 1
+
+
  * percent: locale/numbers.json  
 percentFormats-numberSystem 에서의 %의 위치
+
+
 
  * Decimal Seperator, Number Grouping : locale/numbers.json  
 defaultNumberingSystem": 의 값을 먼저 확인한 후에 "latn”
