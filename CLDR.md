@@ -25,7 +25,7 @@ MMM:	months->format->abbreviated
 MMMM:	months->format->wide  
 NN	:months->format->abbreviated 에서 앞에서 두글자만 추출  
 N	:months->format->narrow  
-calendar.month.format.wide와 calendar.months["stand-alone"].wide의 값이 다르지 다르면 "standAlone" 포맷생성.   
+calendar.month.format.wide와 calendar.months["stand-alone"].wide의 값이 다르면 "standAlone" 포맷생성.   
 LLLL:	Calendar.months["stand-alone"].wide   
 LLL:	Calendar.months["stand-alone"].abbreviated   
 LL:	Calendar.months["stand-alone"].abbreviated 에서 앞의 두 글자 추출.   
