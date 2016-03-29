@@ -59,9 +59,17 @@ timeFormats->long
  * percent: locale/numbers.json  
 percentFormats-numberSystem 에서의 %의 위치
 
-
-
  * Decimal Seperator, Number Grouping : locale/numbers.json  
 defaultNumberingSystem": 의 값을 먼저 확인한 후에 "latn”
 symbols-numberSystem-""   에서의 decimal, group symbol 확인한다.  
 예를 들어, fa-IR 의 경우, "defaultNumberingSystem": "arabext" 이면, "symbols-numberSystem-latn" 이 아니라, "symbols-numberSystem-arabext" 의 decimal, group symbol  을 확인해야한다. 
+
+
+ * currency  
+  ** supplemental/currencyData.json : currencyData.region 의 값들 중에 "_from" 의 값.   
+     "_to"," _from" 로 되어져 있으면 해당 currency 사용은 중지되고 다른 통화로 바뀐 것.      
+  **  symbol : en-US/currency.json : numbers.currencies   
+  ** symbol-alt-narrow의 값이 있으면, 해당 값이 symbol   
+  ** symbol-alt-narrow 값이 없지만, symbol-alt-variant 이 있으면, symbol-alt-variant 이 symbol   
+  ** symbol-alt-narrow , symbol-alt-variant 둘다 없으면 현재 아이립의 값을 유지.   
+  ** 그렇지 않으면, cldr 의 symbol의 값을 유지   
