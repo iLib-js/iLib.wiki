@@ -78,4 +78,4 @@ symbols-numberSystem-""   에서의 decimal, group symbol 확인한다.
      symbol-alt-narrow 값이 없지만, symbol-alt-variant 이 있으면, symbol-alt-variant 이 symbol   
      symbol-alt-narrow , symbol-alt-variant 둘다 없으면 현재 아이립의 값을 유지.   
      그렇지 않으면, cldr 의 symbol의 값을 유지   
-    * CLDR sync up 및 minus currency 관련(https://github.com/iLib-js/iLib/wiki/about-currency-format-of-iLib)
+    * [CLDR sync up 및 minus currency 관련](https://github.com/iLib-js/iLib/wiki/about-currency-format-of-iLib)
