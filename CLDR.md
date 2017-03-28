@@ -6,15 +6,12 @@
 * [Date Field Symbole Table](http://unicode.org/reports/tr35/tr35-dates.html#Date_Field_Symbol_Table)
 * [Date Field Symbole Table](http://unicode.org/reports/tr35/tr35-dates.html#Date_Field_Symbol_Table)
 * [Plural Data](http://unicode.org/reports/tr35/tr35-numbers.html#Language_Plural_Rules)
-
 * CLDR to iLib LocaleData
- * 12/24 시간의 정보 : locale/ca-gregorian.json 의 timeFormats 에서 시간을 표시해주는 H 값을 통해 확인.  
+* 12/24 시간의 정보 : locale/ca-gregorian.json 의 timeFormats 에서 시간을 표시해주는 H 값을 통해 확인.  
 H : 24 시간 / h : 12 시간
-
- * firstDay/weekendStart/weekendEnd : supplemental/weekData.json  
+* firstDay/weekendStart/weekendEnd : supplemental/weekData.json  
  {"sun":0, "mon":1, "tue":2, "wed":3, "thu":4, "fri":5, "sat":6}
-
- * AM/PM translated string  
+* AM/PM translated string  
 calendar-> dayPeriods -> format -> wide
 
 
