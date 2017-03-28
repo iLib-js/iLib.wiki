@@ -5,7 +5,7 @@
 4. ISO 3-letter code for currency
 
 # Minus currency format
-There is two types(`standard` and `accounting`) for currency format in CLDR. We can use both of types for currency. But accounting type is for context of accounting. So, from CLDR 26 iLib has been using `standard` type for minus currency format.
+There is two types(`standard` and `accounting`) for currency format in CLDR. We can use both of types for currency. But accounting type is for context of accounting. So, from CLDR 26, iLib has been using `standard` type for minus currency format.
 Below is survey result about this issue.
 
 **General purpose numbers**
