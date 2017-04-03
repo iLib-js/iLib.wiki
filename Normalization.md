@@ -6,7 +6,7 @@ The Unicode Standard contains both a large set of precomposed modern Hangul syll
 
 In Unicode standard _chapter 3_, there is _Definition #131_.
 * `LVT_Syllable`: A character with `Hangul_Syllable_Type` property value `LVT_Syllable`.
-Abbreviated as LVT.
+Abbreviated as `LVT`.
     * An `LVT_Syllable` has a canonical decomposition to a sequence of the form <`LV`, `T`>
 
 For example, `Hangul Syllable` '각' has a canonical decomposition to a `Hangul Jamo` sequence of the form <가, ᆨ>.
@@ -15,7 +15,7 @@ Likewise, `Hangul Syllable` '가' has a canonical decomposition to a `Hangul 
 
 Here is _Definition #130_.
 * `LV_Syllable`: A character with `Hangul_Syllable_Type` property value `LV_Syllable`.
-Abbreviated as LV.
+Abbreviated as `LV`.
     * An `LV_Syllable` has a canonical decomposition to a sequence of the form <`L`, `V`>.
 
 This is how to decompose Hangul and the way of composing Hangul is the reverse order of decomposition. 
