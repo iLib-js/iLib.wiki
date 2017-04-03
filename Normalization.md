@@ -29,4 +29,4 @@ Here is failed test case.
     iLib tried to compose `LVT` and `T`, so actual result was <ᄀ갂>    
 
 
-For more information, see Unicode Standard(Version 9.0) _Section 12 of Chapter 3_.
+For more information, see Unicode Standard 9.0 _Section 12 of Chapter 3_.
