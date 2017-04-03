@@ -21,7 +21,7 @@ Abbreviated as `LV`.
 # Compose method of iLib
 The way above is how to decompose Hangul and how to compose Hangul is the reverse order of decomposition. 
 But iLib that it was not fixed yet, tried to compose sequence of the form of <`LVT`, `T`>. 
-It can't be `LVT_Syllable`, because `LVT_Syllable` consists of `LV` and `T` not `LVT` and `T`. 
+It can't be `LVT_Syllable`, because `LVT_Syllable` consists of `LV` and `T`, not `LVT` and `T`. 
 That's why unit test using UCD 9.0 is failed.
 Here is failed test case.
 
