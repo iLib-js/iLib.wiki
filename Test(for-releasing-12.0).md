@@ -95,7 +95,7 @@ I could not find that way so I modified `LocaleInfo` class like below:
         if (typeof(ilib.locale) !== 'string') {
         	var plat = ilib._getPlatform();
         	switch (plat) {
-        		case 'browser':
+        	    case 'browser':
                     ilib.locale = 'en-US';
                     break;
 
