@@ -20,76 +20,73 @@ Browsers(js\test\testSuite.html)
 >Running on Mozilla/5.0 (Windows NT 6.1; WOW64; Trident/7.0; SLCC2; .NET CLR 2.0.50727; .NET CLR 3.5.30729; .NET CLR 3.0.30729; Media Center PC 6.0; InfoPath.3; .NET4.0C; .NET4.0E; NetHelper70; CNS_UA; AD_LOGON=4C47452E4E4554; rv:11.0) like Gecko
 
 *Result*: 
-    ddd
-Tests with problems (10 total) - JsUnit
 
-Running on Mozilla/5.0 (Windows NT 6.1; WOW64; Trident/7.0; SLCC2; .NET CLR 2.0.50727; .NET CLR 3.5.30729; .NET CLR 3.0.30729; Media Center PC 6.0; InfoPath.3; .NET4.0C; .NET4.0E; NetHelper70; CNS_UA; AD_LOGON=4C47452E4E4554; rv:11.0) like Gecko
-
-1. root/test/testGlobal.html:testGetLocaleBrowser failed
-
-Expected <ko-KR> (String) but was <en-US> (String)
-
-
-2. root/test/testGlobalCompiled.html:testGetLocaleBrowser failed
-
-Expected <ko-KR> (String) but was <en-US> (String)
-
-
-3. collate/test/testCollation.html:testCollatorWithSortUpperFirst failed
-
-" found nested Array@0
-"
-Expected <e> (String) but was <E> (String)
-
-
-4. collate/test/testCollation.html:testCollatorCaseMixedWithIndexMarkers_zh_Hans failed
-
-" found nested Array@2
-"
-Expected <啊> (String) but was <﷐Banana> (String)
-
-
-5. collate/test/testCollation.html:testCollatorCaseMixedWithIndexMarkers_zh_Hant_stroke failed
-
-" found nested Array@0
-"
-Expected <丿> (String) but was <﷐.10> (String)
-
-
-6. collate/test/testCollation.html:testCollatorCaseMixedWithIndexMarkers_zh_Hant_zhuyin failed
-
-" found nested Array@1
-"
-Expected <褒> (String) but was <﷐ㄆ> (String)
-
-
-7. collate/test/testCollationCompiled.html:testCollatorWithSortUpperFirst failed
-
-" found nested Array@0
-"
-Expected <e> (String) but was <E> (String)
-
-
-8. collate/test/testCollationCompiled.html:testCollatorCaseMixedWithIndexMarkers_zh_Hans failed
-
-" found nested Array@2
-"
-Expected <啊> (String) but was <﷐Banana> (String)
-
-
-9. collate/test/testCollationCompiled.html:testCollatorCaseMixedWithIndexMarkers_zh_Hant_stroke failed
-
-" found nested Array@0
-"
-Expected <丿> (String) but was <﷐.10> (String)
-
-
-10. collate/test/testCollationCompiled.html:testCollatorCaseMixedWithIndexMarkers_zh_Hant_zhuyin failed
-
-" found nested Array@1
-"
-Expected <褒> (String) but was <﷐ㄆ> (String)
-    dddd
+    Tests with problems (10 total) - JsUnit
+    
+    1. root/test/testGlobal.html:testGetLocaleBrowser failed
+    
+    Expected <ko-KR> (String) but was <en-US> (String)
+    
+    
+    2. root/test/testGlobalCompiled.html:testGetLocaleBrowser failed
+    
+    Expected <ko-KR> (String) but was <en-US> (String)
+    
+    
+    3. collate/test/testCollation.html:testCollatorWithSortUpperFirst failed
+    
+    " found nested Array@0
+    "
+    Expected <e> (String) but was <E> (String)
+    
+    
+    4. collate/test/testCollation.html:testCollatorCaseMixedWithIndexMarkers_zh_Hans failed
+    
+    " found nested Array@2
+    "
+    Expected <啊> (String) but was <﷐Banana> (String)
+    
+    
+    5. collate/test/testCollation.html:testCollatorCaseMixedWithIndexMarkers_zh_Hant_stroke failed
+    
+    " found nested Array@0
+    "
+    Expected <丿> (String) but was <﷐.10> (String)
+    
+    
+    6. collate/test/testCollation.html:testCollatorCaseMixedWithIndexMarkers_zh_Hant_zhuyin failed
+    
+    " found nested Array@1
+    "
+    Expected <褒> (String) but was <﷐ㄆ> (String)
+    
+    
+    7. collate/test/testCollationCompiled.html:testCollatorWithSortUpperFirst failed
+    
+    " found nested Array@0
+    "
+    Expected <e> (String) but was <E> (String)
+    
+    
+    8. collate/test/testCollationCompiled.html:testCollatorCaseMixedWithIndexMarkers_zh_Hans failed
+    
+    " found nested Array@2
+    "
+    Expected <啊> (String) but was <﷐Banana> (String)
+    
+    
+    9. collate/test/testCollationCompiled.html:testCollatorCaseMixedWithIndexMarkers_zh_Hant_stroke failed
+    
+    " found nested Array@0
+    "
+    Expected <丿> (String) but was <﷐.10> (String)
+    
+    
+    10. collate/test/testCollationCompiled.html:testCollatorCaseMixedWithIndexMarkers_zh_Hant_zhuyin failed
+    
+    " found nested Array@1
+    "
+    Expected <褒> (String) but was <﷐ㄆ> (String)
 
 `IE8`
 
