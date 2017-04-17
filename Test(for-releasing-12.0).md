@@ -1,10 +1,10 @@
-Test Env
+*Test Environment*
 
-Windows7
+- Windows7
 
-JsUnit 2.2 TestRunner 
+- JsUnit 2.2 TestRunner 
 
-Browsers(js\test\testSuite.html)
+- Browsers test (js\test\testSuite.html)
 
 `Chrome`
 > Running on Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/57.0.2987.133 Safari/537.36 NetHelper70
@@ -87,6 +87,17 @@ Browsers(js\test\testSuite.html)
     " found nested Array@1
     "
     Expected <褒> (String) but was <﷐ㄆ> (String)
+
+Is there the way to change language(`navigator.browserLanguage`, `navigator.browserLanguage` or `navigator.language` in IE11?
+I could not find that way so I modified `LocaleInfo` class like below:
+    ilib.getLocale = function () {
+        if (typeof(ilib.locale) !== 'string') {
+        	var plat = ilib._getPlatform();
+        	switch (plat) {
+        		case 'browser':
+                    ilib.locale = 'en-US';
+                    break;
+
 
 `IE8`
 
