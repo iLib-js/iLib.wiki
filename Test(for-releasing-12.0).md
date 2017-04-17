@@ -102,4 +102,4 @@ I could not find that way so I modified `LocaleInfo` class like below:
 
 `IE8`
 
-Could not install IE8 on Windows7 as usual way. Is it necessary?
+Could not install IE8 on Windows7 in the usual way. Is it necessary?
