@@ -1,4 +1,4 @@
-*Test Environment*
+**Test Environment**
 
 - Windows7
 
@@ -90,6 +90,7 @@
 
 Is there the way to change language(`navigator.browserLanguage`, `navigator.browserLanguage` or `navigator.language` in IE11?
 I could not find that way so I modified `LocaleInfo` class like below:
+
     ilib.getLocale = function () {
         if (typeof(ilib.locale) !== 'string') {
         	var plat = ilib._getPlatform();
