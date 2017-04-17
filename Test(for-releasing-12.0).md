@@ -22,4 +22,5 @@ Browsers(js\test\testSuite.html)
 *Result*: 
 
 `IE8`
+
 Could not install IE8 on Windows7 as usual way. Is it necessary?
