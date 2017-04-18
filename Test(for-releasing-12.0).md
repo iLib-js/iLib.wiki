@@ -95,7 +95,9 @@
         	    case 'browser':
                     ilib.locale = 'en-US';
                     break;
-*The remaining fail cases* are about collation. According to [this page](http://kangax.github.io/compat-table/esintl), IE11 fully supports Intl.Collator. But there is something difference in the implementation compared with FF and Chrome.
+
+*The remaining fail cases* are about collation. But they are using `useNative: false`. These are being analyzed...
+(Fail case 3, 4, 5, 6 are same case with Fail case 7, 8, 9, 10)
 
 ## IE8
 **NOTE:** Could not install IE8 on Windows7 in the usual way. Is it necessary for release?
