@@ -4,7 +4,7 @@
 
 - JsUnit 2.2 TestRunner 
 
-- Browsers test (js\test\testSuite.html)
+- Browsers test (js\test\testSuiteDyn.html)
 
 `Chrome`
 > Running on Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/57.0.2987.133 Safari/537.36 NetHelper70
