@@ -100,6 +100,7 @@
 (*Fail case 3, 4, 5, 6* are duplicated with *Fail case 7, 8, 9, 10*)
 In *Fail case 3*, IE11 has same result with result of Chrome/FF, so if statement of test case is not needed anymore. 
 But in *Fail case 4, 5, 6*, IE11 has different sort result compared with result of Chrome/FF. Maybe IE11 has something different in the implementation of `Array.sort` compared with Chrome/FF. 
+
     // IE11
     ﷐APPLE,﷐Apple,﷐Banana,﷐Lemon,﷐ORange,﷐Orange,﷐Peach,﷐RASPBERRY,﷐Raspberry,﷐Yam,啊,波,吃,次,德,额,佛,各,和,记,科,里,摸,那,坡,起,日,食,四,体,吴,西,一,站,子
     // Chrome/FF
