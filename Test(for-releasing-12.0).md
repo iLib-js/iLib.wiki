@@ -96,8 +96,10 @@
                     ilib.locale = 'en-US';
                     break;
 
-*The remaining fail cases* are about collation. But they are using `useNative: false`. These are being analyzed...
-(Fail case 3, 4, 5, 6 are same case with Fail case 7, 8, 9, 10)
+*The remaining fail cases* are about collation. But they are using `useNative: false`.
+(*Fail case 3, 4, 5, 6* are duplicated with *Fail case 7, 8, 9, 10*)
+In *Fail case 3*, IE11 has same result with result of Chrome/FF, so if statement of test case is not needed anymore. 
+But in *Fail case 4, 5, 6*, IE11 has different sort result(`﷐APPLE,﷐Apple,﷐Banana,﷐Lemon,﷐ORange,﷐Orange,﷐Peach,﷐RASPBERRY,﷐Raspberry,﷐Yam,啊,波,吃,次,德,额,佛,各,和,记,科,里,摸,那,坡,起,日,食,四,体,吴,西,一,站,子`) compared with result of Chrome/FF(`﷐APPLE,﷐Apple,啊,﷐Banana,波,吃,次,德,额,佛,各,和,记,科,﷐Lemon,里,摸,那,﷐ORange,﷐Orange,﷐Peach,坡,起,﷐RASPBERRY,﷐Raspberry,日,食,四,体,吴,西,﷐Yam,一,站,子`). Maybe IE11 has something different in the implementation of `Array.sort` compared with Chrome/FF. 
 
 ## IE8
 **NOTE:** Could not install IE8 on Windows7 in the usual way. Is it necessary for release?
