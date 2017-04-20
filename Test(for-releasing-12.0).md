@@ -185,8 +185,12 @@ Analyzing...
 - Ubuntu 12.04.5 LTS (GNU/Linux 3.11.0-26-generic x86_64)
 - Qt 5.6
 
+`goun@goun:~/Source/ilib-WindowTest/qt$ ant test.qt`
+`Buildfile: /home/goun/Source/ilib-WindowTest/qt/build.xml`
+
 `test.qt:
      [exec] file:///home/goun/Source/ilib-WindowTest/qt/UnitTest/TestSuiteModule.js:98: ReferenceError: module is not defined
      [exec] qml: Running uncompiled dynamic suites: [".","address1","address2","address3","calendar","collate","ctype","date1","date2","date3","daterange1","daterange2","daterange3","durfmt","maps","name","number","phone1","phone2","phone3","strings-ext","units","util"]
      [exec] 
-     [exec] qml: Summary - 17185 tests run, 17185 pass, 0 fail, 746.91 seconds.`
+     [exec] qml: Summary - 17185 tests run, 17185 pass, 0 fail, 746.91 seconds.
+`
