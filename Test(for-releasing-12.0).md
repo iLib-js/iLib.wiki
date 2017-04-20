@@ -110,28 +110,69 @@ But in *Fail case 4, 5, 6*, IE11 has different sort result compared with result 
 **NOTE:** Could not install IE8 on Windows7 in the usual way. Is it necessary for release?
 
 # NodeJS Test 
-### > node testSuite.js
+
 **Test Environment**
 - webOS 4.0
 - nodejs v0.12.0
 
-`util.print: Use console.log instead
-Running uncompiled dynamic suites: ["util",".","calendar","date1","date2","date3","daterange1","daterange2","daterange3","durfmt","number","maps","ctype","strings-ext","phone1","phone2","phone3","units","name","address1","address2","address3","collate"]
-rm: cannot remove '/tmp/nsu-running': No such file or directory`
+*Result*
 
-`util.print: Use console.log instead`
-`Summary - 18695 tests run, 18695 pass, 0 fail, 422.394 seconds.`
+	# node testSuite
+	Running uncompiled dynamic suites:   ["util",".","calendar","date1","date2","date3","daterange1","daterange2","daterange3","durfmt","number","maps","ctype","s	trings-ext","phone1","phone2","phone3","units","name","address1","address2","address3","collate"]	
+	
+	Summary - 18695 tests run, 18695 pass, 0 fail, 422.394 seconds.
+    
+# QT test
 
-**Test Environment**
-- Windows 7
-- nodejs v4.0.0
-
-`(node) util.print is deprecated. Use console.log instead.
-Running uncompiled dynamic suites: ["util",".","calendar","date1","date2","date3","daterange1","daterange2","daterange3","durfmt","numb
-er","maps","ctype","strings-ext","phone1","phone2","phone3","units","name","address1","address2","address3","collate"]
-`
-`Summary - 18695 tests run, 18695 pass, 0 fail, 142.223 seconds.`
+## Ubuntu
 
 **Test Environment**
-- Windows 7
-- nodejs v6.10.2
+- Ubuntu 14.04.3 LTS (GNU/Linux 3.13.0-76-generic x86_64)
+- Qt 5.6.2
+
+*Result*
+    ...
+    testCharmapKRMapToUnicode@file:///home/seonghyup/work/migrateilib/unit_open/js/test/maps/test/testcm_KR.js:335
+    [exec] @file:///home/seonghyup/work/migrateilib/unit_open/qt/UnitTest/runtests.js:42
+    [exec] _runAllTests@file:///home/seonghyup/work/migrateilib/unit_open/qt/UnitTest/runtests.js:35
+    [exec] runTests@file:///home/seonghyup/work/migrateilib/unit_open/qt/UnitTest/runtests.js:119
+    [exec] onCompleted@file:///home/seonghyup/work/migrateilib/unit_open/qt/UnitTest/TestEnvironment.qml:44
+    [exec] @file:///home/seonghyup/work/migrateilib/unit_open/qt/UnitTest/TestSuiteModule.js:86
+    [exec] @file:///home/seonghyup/work/migrateilib/unit_open/qt/UnitTest/runtests.js:127
+    [exec] runTests@file:///home/seonghyup/work/migrateilib/unit_open/qt/UnitTest/runtests.js:125
+    [exec] onCompleted@file:///home/seonghyup/work/migrateilib/unit_open/qt/UnitTest/TestEnvironment.qml:44
+    [exec] @file:///home/seonghyup/work/migrateilib/unit_open/qt/UnitTest/TestSuiteModule.js:86
+    [exec] @file:///home/seonghyup/work/migrateilib/unit_open/qt/UnitTest/runner.js:61
+    [exec] @file:///home/seonghyup/work/migrateilib/unit_open/qt/UnitTest/runner.js:59
+    [exec] onCompleted@file:///home/seonghyup/work/migrateilib/unit_open/qt/UnitTest/TestRunner.qml:91
+    [exec] FAIL: maps/test/testcm_KR.js:testCharmapKRMapToNative()
+    [exec]     
+    [exec] file:///home/seonghyup/work/migrateilib/unit_open/js/lib/Loader.js(undefined): JSON.parse: Parse errorJSON.parse: Parse error
+    [exec] stack:
+    [exec] @file:///home/seonghyup/work/migrateilib/unit_open/js/lib/Loader.js:120
+    [exec] @file:///home/seonghyup/work/migrateilib/unit_open/js/lib/Utils.js:302
+    [exec] @file:///home/seonghyup/work/migrateilib/unit_open/js/lib/Utils.js:420
+    [exec] @file:///home/seonghyup/work/migrateilib/unit_open/js/lib/CharmapTable.js:159
+    [exec] @file:///home/seonghyup/work/migrateilib/unit_open/js/lib/CharmapFactory.js:164
+    [exec] @file:///home/seonghyup/work/migrateilib/unit_open/js/lib/Charset.js:136
+    [exec] @file:///home/seonghyup/work/migrateilib/unit_open/js/lib/Utils.js:459
+    [exec] @file:///home/seonghyup/work/migrateilib/unit_open/js/lib/Charset.js:124
+    [exec] @file:///home/seonghyup/work/migrateilib/unit_open/js/lib/Utils.js:459
+    [exec] @file:///home/seonghyup/work/migrateilib/unit_open/js/lib/Charset.js:106
+    [exec] @file:///home/seonghyup/work/migrateilib/unit_open/js/lib/CharmapFactory.js:140
+    [exec] testCharmapKRMapToNative@file:///home/seonghyup/work/migrateilib/unit_open/js/test/maps/test/testcm_KR.js:349
+    [exec] @file:///home/seonghyup/work/migrateilib/unit_open/qt/UnitTest/runtests.js:42
+    [exec] _runAllTests@file:///home/seonghyup/work/migrateilib/unit_open/qt/UnitTest/runtests.js:35
+    [exec] runTests@file:///home/seonghyup/work/migrateilib/unit_open/qt/UnitTest/runtests.js:119
+    [exec] onCompleted@file:///home/seonghyup/work/migrateilib/unit_open/qt/UnitTest/TestEnvironment.qml:44
+    [exec] @file:///home/seonghyup/work/migrateilib/unit_open/qt/UnitTest/TestSuiteModule.js:86
+    [exec] @file:///home/seonghyup/work/migrateilib/unit_open/qt/UnitTest/runtests.js:127
+    [exec] runTests@file:///home/seonghyup/work/migrateilib/unit_open/qt/UnitTest/runtests.js:125
+    [exec] onCompleted@file:///home/seonghyup/work/migrateilib/unit_open/qt/UnitTest/TestEnvironment.qml:44
+    [exec] @file:///home/seonghyup/work/migrateilib/unit_open/qt/UnitTest/TestSuiteModule.js:86
+    [exec] @file:///home/seonghyup/work/migrateilib/unit_open/qt/UnitTest/runner.js:61
+    [exec] @file:///home/seonghyup/work/migrateilib/unit_open/qt/UnitTest/runner.js:59
+    [exec] onCompleted@file:///home/seonghyup/work/migrateilib/unit_open/qt/UnitTest/TestRunner.qml:91
+    [exec] Summary - 17185 tests run, 17132 pass, 53 fail, 825.538 seconds.
+
+Analyzing...
