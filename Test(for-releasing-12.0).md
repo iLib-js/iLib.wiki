@@ -131,6 +131,7 @@ But in *Fail case 4, 5, 6*, IE11 has different sort result compared with result 
 - Qt 5.6.2
 
 *Result*
+
     ...
     testCharmapKRMapToUnicode@file:///home/seonghyup/work/migrateilib/unit_open/js/test/maps/test/testcm_KR.js:335
     [exec] @file:///home/seonghyup/work/migrateilib/unit_open/qt/UnitTest/runtests.js:42
