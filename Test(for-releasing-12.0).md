@@ -114,12 +114,10 @@ But in *Fail case 4, 5, 6*, IE11 has different sort result compared with result 
 **Test Environment**
 - webOS 3.5 (goldilocks-master #1324)
 - JsUnit 2.2 TestRunner (using `js\test\testSuite.html`)
-- Running on Mozilla/5.0(Linux;NetCast;U) AppleWebKit/537.31(KHTML,like Gecko) Chrome/53.0.2785.34 Safari/537.32 SmartTV.6.0)
+> Running on Mozilla/5.0(Linux;NetCast;U) AppleWebKit/537.31(KHTML,like Gecko) Chrome/53.0.2785.34 Safari/537.32 SmartTV.6.0)
 
-*Result*
 All passed without any erros and failures.Status Done(11695.366 seconds)
-Run: 35601 Errors: 0 Failures: 0
-
+*Result*: Runs: 35601 Errors: 0 Failures: 0
 
 # NodeJS Test 
 
