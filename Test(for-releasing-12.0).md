@@ -121,7 +121,13 @@ But in *Fail case 4, 5, 6*, IE11 has different sort result compared with result 
 	Running uncompiled dynamic suites:   ["util",".","calendar","date1","date2","date3","daterange1","daterange2","daterange3","durfmt","number","maps","ctype","s	trings-ext","phone1","phone2","phone3","units","name","address1","address2","address3","collate"]	
 	
 	Summary - 18695 tests run, 18695 pass, 0 fail, 422.394 seconds.
-    
+   
+**Test Environment**
+- webOS 3.5 (goldilocks-master #1324)
+- JsUnit 2.2 TestRunner (using `js\test\testSuite.html`)
+
+
+
 # QT test
 
 ## Ubuntu
