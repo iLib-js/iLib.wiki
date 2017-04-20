@@ -110,15 +110,24 @@ But in *Fail case 4, 5, 6*, IE11 has different sort result compared with result 
 **NOTE:** Could not install IE8 on Windows7 in the usual way. Is it necessary for release?
 
 # NodeJS Test 
-
+### > node testSuite.js
 **Test Environment**
 - webOS 4.0
 - nodejs v0.12.0
-# node testSuite
+
 util.print: Use console.log instead
 Running uncompiled dynamic suites: ["util",".","calendar","date1","date2","date3","daterange1","daterange2","daterange3","durfmt","number","maps","ctype","strings-ext","phone1","phone2","phone3","units","name","address1","address2","address3","collate"]
 rm: cannot remove '/tmp/nsu-running': No such file or directory
 
 util.print: Use console.log instead
 Summary - 18695 tests run, 18695 pass, 0 fail, 422.394 seconds.
-    
+
+**Test Environment**
+- Window7
+- nodejs v4.0.0
+
+`(node) util.print is deprecated. Use console.log instead.
+Running uncompiled dynamic suites: ["util",".","calendar","date1","date2","date3","daterange1","daterange2","daterange3","durfmt","numb
+er","maps","ctype","strings-ext","phone1","phone2","phone3","units","name","address1","address2","address3","collate"]
+`
+`Summary - 18695 tests run, 18695 pass, 0 fail, 142.223 seconds.`
