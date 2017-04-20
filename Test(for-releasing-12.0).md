@@ -109,6 +109,16 @@ But in *Fail case 4, 5, 6*, IE11 has different sort result compared with result 
 ## IE8
 **NOTE:** Could not install IE8 on Windows7 in the usual way. Is it necessary for release?
 
+
+## webOS 4.0 Browser
+**Test Environment**
+- webOS 3.5 (goldilocks-master #1324)
+- JsUnit 2.2 TestRunner (using `js\test\testSuite.html`)
+
+
+
+
+
 # NodeJS Test 
 
 **Test Environment**
@@ -123,8 +133,18 @@ But in *Fail case 4, 5, 6*, IE11 has different sort result compared with result 
 	Summary - 18695 tests run, 18695 pass, 0 fail, 422.394 seconds.
    
 **Test Environment**
-- webOS 3.5 (goldilocks-master #1324)
-- JsUnit 2.2 TestRunner (using `js\test\testSuite.html`)
+- Windows 7
+- nodejs v4.0.0
+
+*Result*   
+
+	# node testSuite
+`D:\2017\ilib-WindowTest\js\test>node testSuite.js`
+`(node) util.print is deprecated. Use console.log instead.`
+`Running uncompiled dynamic suites ["util",".","calendar","date1","date2","date3","daterange1","daterange2","daterange3","durfmt","numb
+er","maps","ctype","strings-ext","phone1","phone2","phone3","units","name","address1","address2","address3","collate"]`
+`Summary - 18695 tests run, 18695 pass, 0 fail, 142.223 seconds.`
+
 
 
 
