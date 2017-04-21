@@ -146,7 +146,15 @@ er","maps","ctype","strings-ext","phone1","phone2","phone3","units","name","addr
 `Summary - 18695 tests run, 18695 pass, 0 fail, 142.223 seconds.`
 
 
+**Test Environment**
+- Windows 7
+- nodejs v6.10.2    
 
+
+*Result*   
+`Running uncompiled dynamic suites: ["util",".","calendar","date1","date2","date3","daterange1","daterange2","daterange3","durfmt","numb
+er","maps","ctype","strings-ext","phone1","phone2","phone3","units","name","address1","address2","address3","collate"]`
+`Summary - 18695 tests run, 18695 pass, 0 fail, 64.596 seconds.`
 
 # QT test
 
