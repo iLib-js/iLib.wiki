@@ -182,4 +182,3 @@ er","maps","ctype","strings-ext","phone1","phone2","phone3","units","name","addr
 > Running on Mozilla/5.0 (iPad;CPU OS_10_2_1 like Mac OS X) AppleWebKit/602.1.50(KTHML,like Gecko) CriOS/57.2.2987.137 Mobile/14D27 Safari/602.1
 
 Status: Done(7608.549 seconds)
-Runs: 35601 Errors: 6, Failures:685
