@@ -187,6 +187,8 @@ er","maps","ctype","strings-ext","phone1","phone2","phone3","units","name","addr
 
 
 ## Opera
+> Running on Mozilla/5.0 (iPad;CPU OS_10_2_1 like Mac OS X) AppleWebKit/602.4.6(KTHML,like Gecko) Version/10.0 Mobile/14D27 
 
 
 ## Firefox
+> Running on Mozilla/5.0 (iPad;CPU OS_10_2_1 like Mac OS X) AppleWebKit/602.4.6(KTHML,like Gecko) FxiOS/7.3b2772 Mobile 14D27 Safari/602.4.6
