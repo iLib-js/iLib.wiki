@@ -14,6 +14,26 @@
 
 *Result*: Runs: 35951 Errors: 0 Failures: 0
 
+## Safari
+> Running on Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/534.57.2 (KHTML, like Gecko) Version/5.1.7 Safari/534.57.2
+
+*Result*: Runs: 35951 Errors: 0 Failures: 2
+
+    Tests with problems (2 total) - JsUnit
+    
+    1. root/test/testGlobal.html:testGetLocaleBrowser failed
+    
+    Expected <ko-KR> (String) but was <en-US> (String)
+    
+    
+    2. root/test/testGlobalCompiled.html:testGetLocaleBrowser failed
+    
+    Expected <ko-KR> (String) but was <en-US> (String)
+
+**NOTE:** *Fail case 1, 2* is known issue caused by locale.
+
+
+
 ## IE11
 >Running on Mozilla/5.0 (Windows NT 6.1; WOW64; Trident/7.0; SLCC2; .NET CLR 2.0.50727; .NET CLR 3.5.30729; .NET CLR 3.0.30729; Media Center PC 6.0; InfoPath.3; .NET4.0C; .NET4.0E; NetHelper70; CNS_UA; AD_LOGON=4C47452E4E4554; rv:11.0) like Gecko
 
@@ -108,23 +128,6 @@ But in *Fail case 4, 5, 6*, IE11 has different sort result compared with result 
 
 ## IE8
 **NOTE:** Could not install IE8 on Windows7 in the usual way. Is it necessary for release?
-## Safari
-> Running on Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/534.57.2 (KHTML, like Gecko) Version/5.1.7 Safari/534.57.2
-
-*Result*: Runs: 35951 Errors: 0 Failures: 2
-
-    Tests with problems (2 total) - JsUnit
-    
-    1. root/test/testGlobal.html:testGetLocaleBrowser failed
-    
-    Expected <ko-KR> (String) but was <en-US> (String)
-    
-    
-    2. root/test/testGlobalCompiled.html:testGetLocaleBrowser failed
-    
-    Expected <ko-KR> (String) but was <en-US> (String)
-
-**NOTE:** *Fail case 1, 2* is known issue caused by locale.
 
 ## webOS 4.0 Browser
 **Test Environment**
