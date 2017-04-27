@@ -241,8 +241,9 @@ er","maps","ctype","strings-ext","phone1","phone2","phone3","units","name","addr
 `
 
 
-
 # iOS test
+ Due to constraints of the iOS platform, all browser must be built on top of the WebKit rendering engine.
+https://blog.chromium.org/2017/01/open-sourcing-chrome-on-ios.html
 
 ## Chrome
 > Running on Mozilla/5.0 (iPad;CPU OS_10_2_1 like Mac OS X) AppleWebKit/602.1.50(KTHML,like Gecko) CriOS/57.2.2987.137 Mobile/14D27 Safari/602.1
