@@ -13,6 +13,18 @@
 > Running on Mozilla/5.0 (Windows NT 6.3; WOW64; rv:39.0) Getcko/20100101 Firefox/39.0 NetHelper70 
 
 *Result*: Runs: 35951 Errors: 0 Failures: 0
+## Opera
+> Running on Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/57.0.2987.133 Safari/537.36 OPR/44.0.2510.1449
+
+*Result*: Runs: 35951 Errors: 0 Failures: 1
+
+    Tests with problems (1 total) - JsUnit
+
+    1. root/test/testRootDyn.html:testGetLocaleBrowser failed
+
+    Expected <ko> (String) but was <en-US> (String)
+
+**NOTE:** *Fail case 1* is known issue caused by locale.
 
 ## Safari
 > Running on Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/534.57.2 (KHTML, like Gecko) Version/5.1.7 Safari/534.57.2
