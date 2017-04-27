@@ -141,6 +141,41 @@ But in *Fail case 4, 5, 6*, IE11 has different sort result compared with result 
 ## IE8
 **NOTE:** Could not install IE8 on Windows7 in the usual way. Is it necessary for release?
 
+## Edge
+> Running on Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/51.0.2704.79 Safari/537.36 Edge/14.14393
+
+1. collate/legacy/testCollation.html:testCollatorGetComparatorWorksWithCase failed
+
+"A < a"
+Call to assert(boolean) with false
+
+2. collate/legacy/testCollationCompiled.html:testCollatorGetComparatorWorksWithCase failed
+
+"A < a"
+Call to assert(boolean) with false
+
+3. units/legacy/testUnitFmt.html:testUnitFormatTemperature6 failed
+
+Expected <1 093,3333333333335 °C> (String) but was <1 093,3333333333334 °C> (String)
+
+4. maps/legacy/testToUpper.html:testToUpperGreekSigma_default failed
+
+Expected <ΙΑΣΑΣ ΙΑΣΑΣ> (String) but was <ΙΑΣΑς ΙΑΣΑς> (String)
+
+5. maps/legacy/testToUpper.html:testToUpper_el_GR failed
+
+Expected <ΙΑΣΑΣ ΙΑΣΑΣ> (String) but was <ΙΑΣΑς ΙΑΣΑς> (String)
+
+6. maps/legacy/testToUpperCompiled.html:testToUpperGreekSigma_default failed
+
+Expected <ΙΑΣΑΣ ΙΑΣΑΣ> (String) but was <ΙΑΣΑς ΙΑΣΑς> (String)
+
+7. maps/legacy/testToUpperCompiled.html:testToUpper_el_GR failed
+
+Expected <ΙΑΣΑΣ ΙΑΣΑΣ> (String) but was <ΙΑΣΑς ΙΑΣΑς> (String)
+
+
+
 ## webOS 4.0 Browser
 **Test Environment**
 - webOS 3.5 (goldilocks-master #1324)
