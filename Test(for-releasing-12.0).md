@@ -236,8 +236,9 @@ er","maps","ctype","strings-ext","phone1","phone2","phone3","units","name","addr
 `test.qt:
      [exec] file:///home/goun/Source/ilib-WindowTest/qt/UnitTest/TestSuiteModule.js:98: ReferenceError: module is not defined
      [exec] qml: Running uncompiled dynamic suites: [".","address1","address2","address3","calendar","collate","ctype","date1","date2","date3","daterange1","daterange2","daterange3","durfmt","maps","name","number","phone1","phone2","phone3","strings-ext","units","util"]
-     [exec] 
-     [exec] qml: Summary - 17185 tests run, 17185 pass, 0 fail, 746.91 seconds.
+`     [exec]
+ 
+`     [exec] qml: Summary - 17185 tests run, 17185 pass, 0 fail, 746.91 seconds.
 
 **Test Environment**
 - Ubuntu 16.04.5 LTS 
@@ -249,7 +250,8 @@ er","maps","ctype","strings-ext","phone1","phone2","phone3","units","name","addr
 `test.qt:
 `     [exec] file:///codelab/iLib/migration/qt/UnitTest/TestSuiteModule.js:98: ReferenceError: module is not defined
 `     [exec] qml: Running uncompiled dynamic suites: [".","address1","address2","address3","calendar","collate","ctype","date1","date2","date3","daterange1","daterange2","daterange3","durfmt","maps","name","number","phone1","phone2","phone3","strings-ext","units","util"]
-`     [exec] 
+`     [exec]
+ 
 `     [exec] qml: Summary - 17185 tests run, 17185 pass, 0 fail, 754.583 seconds.
 
 # iOS test
