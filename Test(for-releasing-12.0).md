@@ -255,6 +255,8 @@ er","maps","ctype","strings-ext","phone1","phone2","phone3","units","name","addr
 `     [exec] qml: Summary - 17185 tests run, 17185 pass, 0 fail, 754.583 seconds.
 
 ## webOS
+
+** Test Environment **
 - webOS 4.0
 - Qt 5.6
 
@@ -275,7 +277,7 @@ except zh-Hant
 
 zh-Hant
 
-`
+
 
 # iOS test
  Due to constraints of the iOS platform, all browser must be built on top of the WebKit rendering engine.
