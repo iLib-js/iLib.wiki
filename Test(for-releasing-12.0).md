@@ -254,6 +254,29 @@ er","maps","ctype","strings-ext","phone1","phone2","phone3","units","name","addr
  
 `     [exec] qml: Summary - 17185 tests run, 17185 pass, 0 fail, 754.583 seconds.
 
+## webOS
+- webOS 4.0
+- Qt 5.6
+
+*except collation, calendar*
+
+` 2017-01-01T00:12:02.986358Z [726.375169845] user.warning qml-runner [] eos QWARNING {} : Summary - 14685 tests run, 14685 pass, 0 fail, 452.229 seconds.
+
+*calendar*
+
+` 2017-01-01T01:07:06.693848Z [4030.051935879] user.warning qml-runner [] eos QWARNING {} : Summary - 1706 tests run, 1706 pass, 0 fail, 126.889 seconds.
+
+*collate*
+except zh
+` 2017-01-01T01:05:34.028874Z [3937.435282584] user.warning qml-runner [] eos QWARNING {} : Summary - 737 tests run, 737 pass, 0 fail, 95.666 seconds.
+except zh-Hant
+
+` 2017-01-01T01:20:50.453397Z [4853.859805271] user.warning qml-runner [] eos QWARNING {} : Summary - 17 tests run, 17 pass, 0 fail, 799.296 seconds.
+
+zh-Hant
+
+`
+
 # iOS test
  Due to constraints of the iOS platform, all browser must be built on top of the WebKit rendering engine.
 https://blog.chromium.org/2017/01/open-sourcing-chrome-on-ios.html
