@@ -269,13 +269,16 @@ er","maps","ctype","strings-ext","phone1","phone2","phone3","units","name","addr
 ` 2017-01-01T01:07:06.693848Z [4030.051935879] user.warning qml-runner [] eos QWARNING {} : Summary - 1706 tests run, 1706 pass, 0 fail, 126.889 seconds.
 
 *collate*
-except zh
+
+1. except zh
+
 ` 2017-01-01T01:05:34.028874Z [3937.435282584] user.warning qml-runner [] eos QWARNING {} : Summary - 737 tests run, 737 pass, 0 fail, 95.666 seconds.
-except zh-Hant
+
+2. except zh-Hant
 
 ` 2017-01-01T01:20:50.453397Z [4853.859805271] user.warning qml-runner [] eos QWARNING {} : Summary - 17 tests run, 17 pass, 0 fail, 799.296 seconds.
 
-zh-Hant
+3. zh-Hant
 
 
 
