@@ -236,23 +236,23 @@ er","maps","ctype","strings-ext","phone1","phone2","phone3","units","name","addr
 `test.qt:
      [exec] file:///home/goun/Source/ilib-WindowTest/qt/UnitTest/TestSuiteModule.js:98: ReferenceError: module is not defined
      [exec] qml: Running uncompiled dynamic suites: [".","address1","address2","address3","calendar","collate","ctype","date1","date2","date3","daterange1","daterange2","daterange3","durfmt","maps","name","number","phone1","phone2","phone3","strings-ext","units","util"]
-`     [exec]
- 
-`     [exec] qml: Summary - 17185 tests run, 17185 pass, 0 fail, 746.91 seconds.
+     [exec]
+     [exec] qml: Summary - 17185 tests run, 17185 pass, 0 fail, 746.91 seconds.`
 
 **Test Environment**
 - Ubuntu 16.04.5 LTS 
 - Qt 5.6
 
-`$ ant test.qt
-`Buildfile: /codelab/iLib/migration/qt/build.xml
+*Result*
 
-`test.qt:
-`     [exec] file:///codelab/iLib/migration/qt/UnitTest/TestSuiteModule.js:98: ReferenceError: module is not defined
-`     [exec] qml: Running uncompiled dynamic suites: [".","address1","address2","address3","calendar","collate","ctype","date1","date2","date3","daterange1","daterange2","daterange3","durfmt","maps","name","number","phone1","phone2","phone3","strings-ext","units","util"]
-`     [exec]
- 
-`     [exec] qml: Summary - 17185 tests run, 17185 pass, 0 fail, 754.583 seconds.
+    $ ant test.qt    
+    Buildfile: /codelab/iLib/migration/qt/build.xml
+    test.qt:
+    [exec] file:///codelab/iLib/migration/qt/UnitTest/TestSuiteModule.js:98: ReferenceError: module is not defined
+    [exec] qml: Running uncompiled dynamic suites:   
+        [".","address1","address2","address3","calendar","collate","ctype","date1","date2","date3","daterange1","daterange2","daterange3","durfmt","maps","name","number","phone1","phone2","phone3","strings-ext","units","util"]
+    [exec]
+    [exec] qml: Summary - 17185 tests run, 17185 pass, 0 fail, 754.583 seconds.
 
 ## webOS
 
@@ -262,24 +262,25 @@ er","maps","ctype","strings-ext","phone1","phone2","phone3","units","name","addr
 
 *except collation, calendar*
 
-`    2017-01-01T00:12:02.986358Z [726.375169845] user.warning qml-runner [] eos QWARNING {} : Summary - 14685 tests run, 14685 pass, 0 fail, 452.229 seconds.
+`2017-01-01T00:12:02.986358Z [726.375169845] user.warning qml-runner [] eos QWARNING {} : Summary - 14685 tests run, 14685 pass, 0 fail, 452.229 seconds.`
 
 *calendar*
 
-`    2017-01-01T01:07:06.693848Z [4030.051935879] user.warning qml-runner [] eos QWARNING {} : Summary - 1706 tests run, 1706 pass, 0 fail, 126.889 seconds.
+`2017-01-01T01:07:06.693848Z [4030.051935879] user.warning qml-runner [] eos QWARNING {} : Summary - 1706 tests run, 1706 pass, 0 fail, 126.889 seconds.`
 
 *collate*
 
 1. except zh
 
-`    2017-01-01T01:05:34.028874Z [3937.435282584] user.warning qml-runner [] eos QWARNING {} : Summary - 737 tests run, 737 pass, 0 fail, 95.666 seconds.
+`2017-01-01T01:05:34.028874Z [3937.435282584] user.warning qml-runner [] eos QWARNING {} : Summary - 737 tests run, 737 pass, 0 fail, 95.666 seconds.`
 
 2. except zh-Hant
 
-`    2017-01-01T01:20:50.453397Z [4853.859805271] user.warning qml-runner [] eos QWARNING {} : Summary - 17 tests run, 17 pass, 0 fail, 799.296 seconds.
+`2017-01-01T01:20:50.453397Z [4853.859805271] user.warning qml-runner [] eos QWARNING {} : Summary - 17 tests run, 17 pass, 0 fail, 799.296 seconds.`
 
 3. zh-Hant
-`    2017-01-01T01:20:50.453397Z [8306.422512345] user.warning qml-runner [] eos QWARNING {} : Summary - 40 tests run, 40 pass, 0 fail, 8106.065 seconds.
+
+`2017-01-01T02:10:33.245261Z [8306.422512345] user.warning qml-runner [] eos QWARNING {} : Summary - 40 tests run, 40 pass, 0 fail, 8106.065 seconds.`
 
 
 # iOS test
