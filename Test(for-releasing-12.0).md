@@ -321,6 +321,17 @@ Expected <local> (String) but was <America/Los_Angeles> (String)
 
 # Android browser 
 
-## Android Browser (Safari)
+## Android Browser (Firefox)
 > Running on Mozilla/5.0 (Android 5.1; Mobile;rv:53.0) Gecko/53.0 Firefox /53.0
 
+1. collate/legacy/testCollation.html:testCollatorDefaultCase failed
+"a < A" Call to assert(boolean) with false    
+
+2. collate/legacy/testCollation.html:testCollatorGetComparatorWorksWithCase failed
+"a < A" Call to assert(boolean) with false    
+
+3. collate/legacy/testCollationCompiled.html:testCollatorDefaultCase failed
+"a < A" Call to assert(boolean) with false    
+
+4. collate/legacy/testCollationCompiled.html:testCollatorGetComparatorWorksWithCase failed
+"a < A" Call to assert(boolean) with false    
