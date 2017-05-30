@@ -320,9 +320,6 @@ Expected <local> (String) but was <America/Los_Angeles> (String)
 
 
 # Android browser 
-Running on Mozilla/5.0 (Android 5.1; Mobile;rv 53.0) Gecko/53.0 Firefox /53.0
-
-
 
 ## Android Browser (Safari)
 > Running on Mozilla/5.0 (Android 5.1; Mobile;rv:53.0) Gecko/53.0 Firefox /53.0
