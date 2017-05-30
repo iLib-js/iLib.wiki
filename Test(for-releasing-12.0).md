@@ -335,3 +335,6 @@ Expected <local> (String) but was <America/Los_Angeles> (String)
 
 4. collate/legacy/testCollationCompiled.html:testCollatorGetComparatorWorksWithCase failed
 "a < A" Call to assert(boolean) with false    
+
+## Android Browser (Opera)
+> Running on Mozilla/5.0 (Linux; Android 5.1; LG-F500L Build/LMY47D) AppleWebKit/537.36(KHTML, like Gecko) Chrome/55.0.2883.91 Mobile Safari/537.36 OPR/42.7.2246.114996
