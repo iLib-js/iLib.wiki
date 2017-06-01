@@ -337,4 +337,8 @@ Expected <local> (String) but was <America/Los_Angeles> (String)
 "a < A" Call to assert(boolean) with false    
 
 ## Android Browser (Opera)
-> Running on Mozilla/5.0 (Linux; Android 5.1; LG-F500L Build/LMY47D) AppleWebKit/537.36(KHTML, like Gecko) Chrome/55.0.2883.91 Mobile Safari/537.36 OPR/42.7.2246.114996
+> Running on Mozilla/5.0 (Linux; Android 5.1; LG-F500L Build/LMY47D) AppleWebKit/537.36(KHTML, like Gecko) Chrome/55.0.2883.91 Mobile Safari/537.36 OPR/42.7.2246.114996   
+
+
+* Lack of a memory, Running all of unnitest at once take sooooo long. Running unnitest manually per features.
+It passed them all with out any failures.
