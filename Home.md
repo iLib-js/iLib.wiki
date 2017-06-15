@@ -2,7 +2,7 @@ Welcome to the iLib wiki!
 
 ## Getting Started
 * [iLib sourceforge wiki](https://sourceforge.net/p/i18nlib/wiki/iLib%20-%20an%20internationalization%20library%20written%20in%20Javascript/)
-* [iLib API Reference latest stable](http://www.translationcircle.com/ilib/11.0/jsdoc/)
+* [iLib API Reference latest stable](http://www.translationcircle.com/ilib/doc/jsdoc/)
 * [iLib API Reference latest development release](http://www.translationcircle.com/ilib/jsdoc/)
 * [Related Private Repository](https://github.com/enyojs/iLib)
 
@@ -28,3 +28,7 @@ Articles in Korean. 한국어로 된 기사.
 * [Unicode](http://www.unicode.com/)
 * [Unicode Common Locale Data Repository](http://cldr.unicode.com/)
 * [Unicode Table](http://unicode-table.com/en/blocks/)
+
+## Documentation for Older Releases
+* [10.0](http://www.translationcircle.com/ilib/doc/10.0/jsdoc/)
+* [11.0](http://www.translationcircle.com/ilib/doc/11.0/jsdoc/)
