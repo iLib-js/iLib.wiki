@@ -10,7 +10,7 @@ Welcome to the iLib wiki!
 
 Articles in English. 영어로 된 기사.
 
-* [More extensive documentation](https://github.com/iLib-js/iLib/blob/development/doc/index.md)
+* [More extensive documentation](https://github.com/iLib-js/iLib/blob/development/docs/index.md)
 
 Articles in Korean. 한국어로 된 기사.
 
