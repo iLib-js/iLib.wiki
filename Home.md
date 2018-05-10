@@ -1,11 +1,10 @@
 Welcome to the iLib wiki!
 
 ## Getting Started
-* [iLib sourceforge wiki](https://sourceforge.net/p/i18nlib/wiki/iLib%20-%20an%20internationalization%20library%20written%20in%20Javascript/)
 * [iLib API Reference latest stable](http://www.translationcircle.com/ilib/doc/jsdoc/)
 * [iLib API Reference latest development release](http://www.translationcircle.com/ilib/jsdoc/)
 * [Related Private Repository](https://github.com/enyojs/iLib)
-
+* [iLib Demo](http://www.translationcircle.com/ilib/demo/)
 ## Knowledge Base
 
 Articles in English. 영어로 된 기사.
