@@ -25,4 +25,4 @@ Articles are mixed with English and Korean
 * [Unicode Common Locale Data Repository](http://cldr.unicode.com/)
 * [Unicode Table](http://unicode-table.com/en/blocks/)
 * [IANA_Time Zone Database](https://www.iana.org/time-zones)
-* [w3 International](http://www.w3.org/International/)
+* [W3 International](http://www.w3.org/International/)
