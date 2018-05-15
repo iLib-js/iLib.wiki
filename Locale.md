@@ -14,3 +14,10 @@
 
 #### Answer: 
 > `nb (Norwegian Bokmal)` and `nn(Norwegian Nynorsk)` are the actual [ISO Language Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) we should be using. Now the two flavors of Norwegian are close enough together that I would call them dialects of each other (like North and South Korean). but for some reason, someone decided they are far enough apart to give them separate ISO tags. To specify Norwegian in general, they created the `no` macro-language tag. Then can be used when the exact dialect doesn't matter too much. The collation and date formatting are two cases where the dialect doesn't matter too much. Both flavors of Norwegian are sorted the exact same way, and the date formats are the same between them as well (or they should be) For consistency, we can change all the tests in iLib use `nb-No`, even for collation and dateformats, so that it is clear. 
+
+### 3. Macro language
+#### Question:
+> What is `macro-language'?
+#### Answer:
+> It's defined to [ISO 639 standard](https://en.wikipedia.org/wiki/ISO_639_macrolanguage). It is for languages that are strong dialects of each other and maybe are considered different languages, maybe not. 
+> Related feature PR: https://github.com/iLib-js/iLib/pull/77
