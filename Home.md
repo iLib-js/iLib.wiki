@@ -1,7 +1,8 @@
 Welcome to the iLib wiki!
 
 ## Getting Started
-* [More extensive documentation](https://github.com/iLib-js/iLib/blob/development/docs/index.md)
+
+* ### [More extensive documentation](https://github.com/iLib-js/iLib/blob/development/docs/index.md)
 * [iLib API Reference latest stable](http://www.translationcircle.com/ilib/doc/jsdoc/)
 * [iLib API Reference latest development release](http://www.translationcircle.com/ilib/doc/jsdoc/)
 * [iLib Demo](http://www.translationcircle.com/ilib/demo/)
@@ -24,7 +25,3 @@ Articles are mixed with English and Korean
 * [Unicode Table](http://unicode-table.com/en/blocks/)
 * [IANA_Time Zone Database](https://www.iana.org/time-zones)
 * [w3 International](http://www.w3.org/International/)
-
-## Documentation for Older Releases
-* [10.0](http://www.translationcircle.com/ilib/doc/10.0/jsdoc/)
-* [11.0](http://www.translationcircle.com/ilib/doc/11.0/jsdoc/)
