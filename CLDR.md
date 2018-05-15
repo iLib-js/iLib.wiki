@@ -2,7 +2,6 @@
 * iLib 은 현재 CLDR 30 버전으로 Sync Up 되어있다.
 * svn checkout http://www.unicode.org/repos/cldr-aux/json/
 * https://github.com/unicode-cldr/cldr-json
-* [CLDR Version 26 Summary](http://www.unicode.org/cldr/charts/26/summary/root.html)
 * [Date Field Symbole Table](http://unicode.org/reports/tr35/tr35-dates.html#Date_Field_Symbol_Table)
 * [Date Field Symbole Table](http://unicode.org/reports/tr35/tr35-dates.html#Date_Field_Symbol_Table)
 * [Plural Data](http://unicode.org/reports/tr35/tr35-numbers.html#Language_Plural_Rules)
@@ -13,7 +12,6 @@ H : 24 시간 / h : 12 시간
  {"sun":0, "mon":1, "tue":2, "wed":3, "thu":4, "fri":5, "sat":6}
 * AM/PM translated string  
 calendar-> dayPeriods -> format -> wide
-
 
  * DateFmt 에서 Length에 따른 Month 표시  : locale/ca-gregorian.json  
 M:	1,2,3…..12  
@@ -40,14 +38,11 @@ ccc:	Calendar.days["stand-alone"].abbreviated
 cc:	Calendar.days["stand-alone"].short   
 c:	Calendar.days["stand-alone"].narrow
 
-
  * timeFormat  
 timeFormats->long
 
-
  * date-time order  
 {time} : 0, {date} : 1
-
 
  * Date/Time Duration : locale/units.json   
    * Full format : units.long에 매칭   
@@ -69,7 +64,6 @@ percentFormats-numberSystem 에서의 %의 위치
 defaultNumberingSystem": 의 값을 먼저 확인한 후에 "latn”
 symbols-numberSystem-""   에서의 decimal, group symbol 확인한다.  
 예를 들어, fa-IR 의 경우, "defaultNumberingSystem": "arabext" 이면, "symbols-numberSystem-latn" 이 아니라, "symbols-numberSystem-arabext" 의 decimal, group symbol  을 확인해야한다. 
-
 
  * currency
    * supplemental/currencyData.json : currencyData.region 의 값들 중에 "_from" 의 값. :"_to"," _from" 로 되어져 있으면 해당 currency 사용은 중지되고 다른 통화로 바뀐 것.      
