@@ -17,6 +17,7 @@ Articles are mixed with English and Korean
 * [Character Normalization](https://github.com/iLib-js/iLib/wiki/Normalization)
 * [Collation](https://github.com/iLib-js/iLib/wiki/Collation)
 * [RTL](https://github.com/iLib-js/iLib/wiki/rtl)
+* [Currency Format of iLib](https://github.com/iLib-js/iLib/wiki/Currency-Format-of-iLib)
 
 ## Reference Sites
 * [BCP-47 Validator](http://schneegans.de/lv/)
