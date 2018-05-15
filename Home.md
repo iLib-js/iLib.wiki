@@ -4,7 +4,6 @@ Welcome to the iLib wiki!
 * [More extensive documentation](https://github.com/iLib-js/iLib/blob/development/docs/index.md)
 * [iLib API Reference latest stable](http://www.translationcircle.com/ilib/doc/jsdoc/)
 * [iLib API Reference latest development release](http://www.translationcircle.com/ilib/doc/jsdoc/)
-* [Related Private Repository](https://github.com/enyojs/iLib)
 * [iLib Demo](http://www.translationcircle.com/ilib/demo/)
 
 ## Knowledge Base
