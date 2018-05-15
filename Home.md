@@ -1,18 +1,18 @@
 Welcome to the iLib wiki!
 
 ## Getting Started
+* [More extensive documentation](https://github.com/iLib-js/iLib/blob/development/docs/index.md)
 * [iLib API Reference latest stable](http://www.translationcircle.com/ilib/doc/jsdoc/)
 * [iLib API Reference latest development release](http://www.translationcircle.com/ilib/doc/jsdoc/)
 * [Related Private Repository](https://github.com/enyojs/iLib)
 * [iLib Demo](http://www.translationcircle.com/ilib/demo/)
-## Knowledge Base
 
+## Knowledge Base
 Articles in English. 영어로 된 기사.
 
-* [More extensive documentation](https://github.com/iLib-js/iLib/blob/development/docs/index.md)
 
 Articles in Korean. 한국어로 된 기사.
-
+* [Locale](https://github.com/iLib-js/iLib/wiki/Locale)
 * [CLDR](https://github.com/iLib-js/iLib/wiki/CLDR) : Common Data Locale Repository (in Korean)
 * [UCD](https://github.com/iLib-js/iLib/wiki/UCD): Unicode Character Database
 * [Calendar](https://github.com/iLib-js/iLib/wiki/Calendar)
