@@ -8,7 +8,7 @@ Welcome to the iLib wiki!
 * [iLib Demo](http://www.translationcircle.com/ilib/demo/)
 
 ## Knowledge Base
-Articles are mixed of English and Korean
+Articles are mixed with English and Korean
 * [Locale](https://github.com/iLib-js/iLib/wiki/Locale)
 * [CLDR](https://github.com/iLib-js/iLib/wiki/CLDR) : Common Data Locale Repository (in Korean)
 * [UCD](https://github.com/iLib-js/iLib/wiki/UCD): Unicode Character Database
