@@ -10,8 +10,8 @@ Welcome to the iLib wiki!
 ## Knowledge Base
 Articles are mixed with English and Korean
 * [Locale](https://github.com/iLib-js/iLib/wiki/Locale)
-* [CLDR](https://github.com/iLib-js/iLib/wiki/CLDR) : Common Data Locale Repository (in Korean)
-* [UCD](https://github.com/iLib-js/iLib/wiki/UCD): Unicode Character Database
+* [CLDR](https://github.com/iLib-js/iLib/wiki/CLDR)
+* [UCD](https://github.com/iLib-js/iLib/wiki/UCD)
 * [Calendar](https://github.com/iLib-js/iLib/wiki/Calendar)
 * [PhoneNumber Formatting Information](https://github.com/iLib-js/iLib/wiki/PhoneNumber)
 * [Character Normalization](https://github.com/iLib-js/iLib/wiki/Normalization)
