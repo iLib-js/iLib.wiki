@@ -3,8 +3,8 @@ Welcome to the iLib wiki!
 ## Getting Started
 
 * ### [More extensive documentation](https://github.com/iLib-js/iLib/blob/development/docs/index.md)
-* [iLib API Reference latest stable](http://www.translationcircle.com/ilib/doc/jsdoc/)
-* [iLib API Reference latest development release](http://www.translationcircle.com/ilib/doc/jsdoc/)
+* [iLib API Reference latest stable](https://ilib-js.github.io/iLib/docs/api/jsdoc/index.html)
+* [iLib API Reference latest development release](https://ilib-js.github.io/iLib/docs/api/jsdoc/index.html)
 * [iLib Demo](http://www.translationcircle.com/ilib/demo/)
 
 ## Knowledge Base
